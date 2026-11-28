@@ -1,71 +1,216 @@
 # Academics index
 
-Index of my coursework and learning repositories from PSG College of Technology, Coimbatore. Private repos are listed without links.
+Index of my coursework repositories for the **M.Sc. Software Systems** programme (2020 regulations, ten semesters, 212 credits), organised by semester and course. Each course links to a sub-index page with its topics and the repos that cover it.
 
-**30 repositories**
+**26 open-source repositories · 101 courses indexed** · Author: **Prem Dharshan D**
 
+## About my academics
 
-## Recent coursework
+- Programme: M.Sc. Software Systems (integrated, ten semesters), PSG College of Technology, Coimbatore
+- Coursework spans programming (C, Python, Java, C++, Haskell), systems (UNIX, OS, networks), data and ML (databases, data mining, machine learning, deep learning, computer vision) and software engineering (patterns, compilers, testing)
+- The semester 9 labs (20XW96, 20XW97, 20XW98) were AI-assisted; every other repo here was written and developed by me for the coursework. Details in each repo's `NOTICE.md`
 
-| Repo | Notes |
-|---|---|
-| [20XW96](https://github.com/Prem-Dharshan/20XW96) | Deep Learning lab: NumPy and PyTorch/TensorFlow implementations, GAN, and an interactive RNN/LSTM lecture demo. 23 commits. |
-| [20XW97](https://github.com/Prem-Dharshan/20XW97) | Computer Vision lab: from-scratch NumPy pixel-loop algorithms (dilation, erosion, etc.), notebooks and a live violation demo. |
-| [20XW98](https://github.com/Prem-Dharshan/20XW98) | Functional Programming lab in Haskell with CA1 tooling. |
-| Sem8 🔒 | Private semester 8 ML coursework: collaborative filtering, PCA, SVD, preprocessing metrics. |
-| Academics 🔒 | Private catch-all archive of coursework in C, C++ and Python. |
-| [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab) | Distributed Enterprise Computing lab: Python/HTML solutions and documentation. |
-| [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) | Android Kotlin projects for Mobile Computing lab, incl. FeedbackApp. |
-| [Artifical-Intelligence](https://github.com/Prem-Dharshan/Artifical-Intelligence) | AI lab: search algorithms, fuzzy controller and more. |
-| [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) | ML coursework notebooks: KNN, clustering and more. |
-| [sac](https://github.com/Prem-Dharshan/sac) | Study notes/code for data mining and IR tasks. |
+## Licence, copyright and trademarks
 
-## Systems and operating systems
+- Code repos: **GPL-3.0-only**. This index: **CC BY-NC-SA 4.0**. Copyright © 2023–2026 Prem Dharshan D
+- “Prem Dharshan D™”, “DPD™” and “EWhizard™” are unregistered trademarks of Prem Dharshan D; licences grant no right to use them
+- Independent personal work. PSG College of Technology and its faculty did not author, contribute to, review or endorse any of it
+- Coursework problems are standard, so code may resemble solutions found elsewhere; it was written by me. Using it in your own submissions without attribution may break your institution's integrity rules
+- See [NOTICE.md](NOTICE.md)
 
-| Repo | Notes |
-|---|---|
-| [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes) | UNIX system programming in C (threads, IPC). |
-| Unix-Packages 🔒 | Private C utilities: context switcher, CPU profiler, deadlock detector. |
-| [20XW41-Notes](https://github.com/Prem-Dharshan/20XW41-Notes) | Notes on The Design of the UNIX Operating System. |
+## Index by semester
 
-## Compilers, patterns and Java
+### Semester I
 
-| Repo | Notes |
-|---|---|
-| [compiler-design](https://github.com/Prem-Dharshan/compiler-design) | Compiler design worksheets in C++. |
-| compiler.dpd 🔒 | Private custom compiler turning .dpd markup into dynamic HTML. |
-| [Software-Patterns](https://github.com/Prem-Dharshan/Software-Patterns) | Java design pattern implementations. |
-| [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) | Java coursework incl. deadlock simulation. |
+| Code | Course | Credits | Repositories |
+|---|---|---|---|
+| [20XW11](courses/20XW11.md) | Calculus and Its Applications | 4 | – |
+| [20XW12](courses/20XW12.md) | English for Professional Skills | 3 | – |
+| [20XW13](courses/20XW13.md) | Applied Physics | 4 | – |
+| [20XW14](courses/20XW14.md) | Analog and Digital Electronics | 4 | – |
+| [20XW15](courses/20XW15.md) | Problem Solving and C Programming | 4 | [C_Codes](https://github.com/Prem-Dharshan/C_Codes) |
+| [20XW16](courses/20XW16.md) | Engineering Graphics and Geometric Modelling | 2 | – |
+| [20XW17](courses/20XW17.md) | C Programming Lab | 2 | [C_Codes](https://github.com/Prem-Dharshan/C_Codes) |
+| [20XW18](courses/20XW18.md) | Applied Physics and Digital Electronics Lab | 2 | – |
 
-## Networks and databases
+### Semester II
 
-| Repo | Notes |
-|---|---|
-| [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) | Networking lab code incl. parity checks and Packet Tracer files. |
-| [Big-Data-and-Modern-Databases](https://github.com/Prem-Dharshan/Big-Data-and-Modern-Databases) | PyMongo lab sheets. |
-| [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) | PL/SQL trigger notes. |
+| Code | Course | Credits | Repositories |
+|---|---|---|---|
+| [20XW21](courses/20XW21.md) | Linear Algebra | 4 | – |
+| [20XW22](courses/20XW22.md) | Discrete Structures | 4 | – |
+| [20XW23](courses/20XW23.md) | Data Structures and Algorithms | 3 | [AVL_tree_ADT](https://github.com/Prem-Dharshan/AVL_tree_ADT), [competitive-programming](https://github.com/Prem-Dharshan/competitive-programming) |
+| [20XW24](courses/20XW24.md) | Object Oriented Programming | 3 | – |
+| [20XW25](courses/20XW25.md) | Computer Organization | 3 | [Computer_Organization](https://github.com/Prem-Dharshan/Computer_Organization) |
+| [20XW26](courses/20XW26.md) | Data Structures Lab | 2 | [AVL_tree_ADT](https://github.com/Prem-Dharshan/AVL_tree_ADT) |
+| [20XW27](courses/20XW27.md) | Object Computing Lab | 2 | – |
+| [20XW28](courses/20XW28.md) | Python Programming Lab | 2 | [Python_Codes](https://github.com/Prem-Dharshan/Python_Codes) |
+| [20XW29](courses/20XW29.md) | Personality and Character Development | – | – |
 
-## Algorithms, theory and architecture
+### Semester III
 
-| Repo | Notes |
-|---|---|
-| [AVL_tree_ADT](https://github.com/Prem-Dharshan/AVL_tree_ADT) | Templated AVL tree in C++. |
-| FFT 🔒 | FFT implementation in C++. |
-| [competitive-programming](https://github.com/Prem-Dharshan/competitive-programming) | CP tracker: CodeChef, LeetCode, Project Euler. |
-| [Computer_Organization](https://github.com/Prem-Dharshan/Computer_Organization) | MIPS calculator and NRD algorithm. |
+| Code | Course | Credits | Repositories |
+|---|---|---|---|
+| [20XW31](courses/20XW31.md) | Probability and Statistics | 4 | – |
+| [20XW32](courses/20XW32.md) | Database Management System | 3 | [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) |
+| [20XW33](courses/20XW33.md) | Transform Techniques | 4 | [FFT](https://github.com/Prem-Dharshan/FFT), [Matlab_Codes](https://github.com/Prem-Dharshan/Matlab_Codes) |
+| [20XW34](courses/20XW34.md) | Design and Analysis of Algorithms | 3 | [competitive-programming](https://github.com/Prem-Dharshan/competitive-programming) |
+| [20XW35](courses/20XW35.md) | Microprocessor and Embedded Systems | 3 | – |
+| [20XW36](courses/20XW36.md) | Design and Analysis of Algorithms Lab | 2 | – |
+| [20XW37](courses/20XW37.md) | Embedded Systems Lab | 2 | – |
+| [20XW38](courses/20XW38.md) | RDBMS Lab | 2 | [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) |
 
-## Languages and web
+### Semester IV
 
-| Repo | Notes |
-|---|---|
-| [C_Codes](https://github.com/Prem-Dharshan/C_Codes) | Early C exercises. |
-| [Python_Codes](https://github.com/Prem-Dharshan/Python_Codes) | Python practice code. |
-| [R-Codes](https://github.com/Prem-Dharshan/R-Codes) | R lab: BFGS, LP cargo loading. |
-| [Matlab_Codes](https://github.com/Prem-Dharshan/Matlab_Codes) | MATLAB lab worksheets. |
-| [Web_Design_Codes](https://github.com/Prem-Dharshan/Web_Design_Codes) | HTML/PHP/JS web design lab work. |
+| Code | Course | Credits | Repositories |
+|---|---|---|---|
+| [20XW41](courses/20XW41.md) | Accounting and Financial Management | 4 | – |
+| [20XW42](courses/20XW42.md) | Computer Networks and TCP/IP | 3 | [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) |
+| [20XW43](courses/20XW43.md) | Operations Research | 4 | – |
+| [20XW44](courses/20XW44.md) | Software Engineering Techniques | 4 | – |
+| [20XW45](courses/20XW45.md) | Operating Systems | 4 | [Unix-Packages](https://github.com/Prem-Dharshan/Unix-Packages) |
+| [20XW46](courses/20XW46.md) | Computer Networks and TCP/IP Lab | 2 | [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) |
+| [20XW47](courses/20XW47.md) | Mathematical Computing Lab (with R) | 2 | [R-Codes](https://github.com/Prem-Dharshan/R-Codes) |
+| [20XW48](courses/20XW48.md) | Web Designing Lab | 2 | [Web_Design_Codes](https://github.com/Prem-Dharshan/Web_Design_Codes) |
 
-## Reference
+### Semester V
 
-| Repo | Notes |
-|---|---|
-| [ML-For-Beginners](https://github.com/Prem-Dharshan/ML-For-Beginners) | Fork of Microsoft ML-For-Beginners curriculum. |
+| Code | Course | Credits | Repositories |
+|---|---|---|---|
+| [20XW51](courses/20XW51.md) | UNIX Architecture and Programming | 3 | [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes) |
+| [20XW52](courses/20XW52.md) | Java Programming | 3 | [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) |
+| [20XW53](courses/20XW53.md) | Machine Learning | 3 | [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) |
+| [20XW54](courses/20XW54.md) | Theory of Computing | 4 | [Academics](https://github.com/Prem-Dharshan/Academics) |
+| [20XW55](courses/20XW55.md) | Professional Elective I | – | – |
+| [20XW56](courses/20XW56.md) | UNIX Shell and System Programming Lab | 2 | [Academics](https://github.com/Prem-Dharshan/Academics), [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes), [Unix-Packages](https://github.com/Prem-Dharshan/Unix-Packages) |
+| [20XW57](courses/20XW57.md) | Java Programming Lab | 2 | [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) |
+| [20XW58](courses/20XW58.md) | Machine Learning Lab | 2 | [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) |
+
+### Semester VI
+
+| Code | Course | Credits | Repositories |
+|---|---|---|---|
+| [20XW61](courses/20XW61.md) | Mobile Computing | 3 | [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) |
+| [20XW62](courses/20XW62.md) | Artificial Intelligence | 3 | [Artifical-Intelligence](https://github.com/Prem-Dharshan/Artifical-Intelligence) |
+| [20XW63](courses/20XW63.md) | Software Patterns | 4 | [Software-Patterns](https://github.com/Prem-Dharshan/Software-Patterns) |
+| [20XW64](courses/20XW64.md) | Principles of Compiler Design | 4 | [compiler-design](https://github.com/Prem-Dharshan/compiler-design) |
+| [20XW65](courses/20XW65.md) | Professional Elective II | – | – |
+| [20XW66](courses/20XW66.md) | Mobile Computing Lab | 2 | [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) |
+| [20XW67](courses/20XW67.md) | Artificial Intelligence Lab | 1 | [Artifical-Intelligence](https://github.com/Prem-Dharshan/Artifical-Intelligence) |
+| [20XW68](courses/20XW68.md) | Distributed Enterprise Computing Lab | 2 | [Academics](https://github.com/Prem-Dharshan/Academics), [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab) |
+
+### Semester VII
+
+| Code | Course | Credits | Repositories |
+|---|---|---|---|
+| [20XWP1](courses/20XWP1.md) | Project Work I | – | – |
+
+### Semester VIII
+
+| Code | Course | Credits | Repositories |
+|---|---|---|---|
+| [20XW81](courses/20XW81.md) | Information Retrieval and Web Search | 3 | – |
+| [20XW82](courses/20XW82.md) | Data Mining | 3 | – |
+| [20XW83](courses/20XW83.md) | Software Project Management | 3 | – |
+| [20XW84](courses/20XW84.md) | Professional Elective III | – | – |
+| [20XW85](courses/20XW85.md) | Open Elective I | – | – |
+| [20XW86](courses/20XW86.md) | Information Retrieval and Web Search Lab | 2 | [sac](https://github.com/Prem-Dharshan/sac) |
+| [20XW87](courses/20XW87.md) | Data Mining Lab | 2 | [sac](https://github.com/Prem-Dharshan/sac) |
+| [20XW88](courses/20XW88.md) | Capstone Project Lab | 2 | – |
+
+### Semester IX
+
+| Code | Course | Credits | Repositories |
+|---|---|---|---|
+| [20XW91](courses/20XW91.md) | Computer Vision and Image Analysis | 3 | – |
+| [20XW92](courses/20XW92.md) | Software Testing | 3 | – |
+| [20XW93](courses/20XW93.md) | Deep Learning | 3 | – |
+| [20XW94](courses/20XW94.md) | Professional Elective IV | – | – |
+| [20XW95](courses/20XW95.md) | Open Elective II | – | – |
+| [20XW96](courses/20XW96.md) | Deep Learning Lab | 2 | [20XW96](https://github.com/Prem-Dharshan/20XW96) |
+| [20XW97](courses/20XW97.md) | Computer Vision Lab | 2 | [20XW97](https://github.com/Prem-Dharshan/20XW97) |
+| [20XW98](courses/20XW98.md) | Functional Programming Lab | 2 | [20XW98](https://github.com/Prem-Dharshan/20XW98) |
+
+### Electives
+
+| Code | Course | Credits | Repositories |
+|---|---|---|---|
+| [20XWA1](courses/20XWA1.md) | Modelling and Simulation | 4 | – |
+| [20XWA2](courses/20XWA2.md) | Big Data and Modern Database Systems | 4 | [Academics](https://github.com/Prem-Dharshan/Academics), [Big-Data-and-Modern-Databases](https://github.com/Prem-Dharshan/Big-Data-and-Modern-Databases) |
+| [20XWA3](courses/20XWA3.md) | Software Metrics | 4 | – |
+| [20XWA4](courses/20XWA4.md) | Parallel and Distributed Computing | 4 | – |
+| [20XWA5](courses/20XWA5.md) | Data Compression | 4 | – |
+| [20XWA6](courses/20XWA6.md) | Computer Graphics and Visualization | 4 | – |
+| [20XWA7](courses/20XWA7.md) | Principles of Programming Languages | 4 | – |
+| [20XWA8](courses/20XWA8.md) | Agile Software Development | 4 | – |
+| [20XWA9](courses/20XWA9.md) | DevOps | 4 | – |
+| [20XWAA](courses/20XWAA.md) | Cloud Computing | 4 | – |
+| [20XWAB](courses/20XWAB.md) | Social Network Analysis | 4 | – |
+| [20XWAC](courses/20XWAC.md) | Predictive Analytics | 4 | – |
+| [20XWAD](courses/20XWAD.md) | Security In Computing | 4 | – |
+| [20XWAE](courses/20XWAE.md) | Advanced Computer Graphics | 4 | – |
+| [20XWAF](courses/20XWAF.md) | Big Data Analytics | 4 | – |
+| [20XWAG](courses/20XWAG.md) | Natural Language Processing | 4 | – |
+| [20XWAH](courses/20XWAH.md) | Internet of Things | 4 | – |
+| [20XWAI](courses/20XWAI.md) | Advanced Systems Programming | 4 | – |
+| [20XWAJ](courses/20XWAJ.md) | Statistical Learning | 4 | – |
+| [20XWAK](courses/20XWAK.md) | Virtual and Augmented Reality | 4 | – |
+| [20XWAL](courses/20XWAL.md) | Applied Graph Theory | 4 | – |
+| [20XWAM](courses/20XWAM.md) | Wireless Networks | 4 | – |
+| [20XWAN](courses/20XWAN.md) | Network Forensics | 4 | – |
+| [20XWAO](courses/20XWAO.md) | Randomized Algorithms | 4 | – |
+| [20XWAP](courses/20XWAP.md) | Reinforcement Learning | 4 | – |
+| [20XWAQ](courses/20XWAQ.md) | Computer Forensics | 4 | – |
+| [20XWAR](courses/20XWAR.md) | Stochastic Processes | 4 | – |
+| [20XWO1](courses/20XWO1.md) | Principles of Management and Behavioural Sciences | 4 | – |
+| [20XWO2](courses/20XWO2.md) | Entrepreneurship | 4 | – |
+| [20XWO3](courses/20XWO3.md) | Environmental Science and Green Computing | 4 | – |
+| [20XWO4](courses/20XWO4.md) | Fundamentals of Quantum Computation | – | – |
+| [20XWO5](courses/20XWO5.md) | Computational Foundations for Robotics | 4 | – |
+| [20XWO6](courses/20XWO6.md) | Mathematical Modelling | 4 | – |
+| [20XWO7](courses/20XWO7.md) | Computational Finance | 4 | – |
+
+### Semester X
+
+| Code | Course | Credits | Repositories |
+|---|---|---|---|
+| [20XWP2](courses/20XWP2.md) | Project Work II | – | – |
+
+## Index by repository
+
+| Repository | Courses | Authorship |
+|---|---|---|
+| [20XW96](https://github.com/Prem-Dharshan/20XW96) | [20XW96](courses/20XW96.md) | AI-assisted |
+| [20XW97](https://github.com/Prem-Dharshan/20XW97) | [20XW97](courses/20XW97.md) | AI-assisted |
+| [20XW98](https://github.com/Prem-Dharshan/20XW98) | [20XW98](courses/20XW98.md) | AI-assisted |
+| [Academics](https://github.com/Prem-Dharshan/Academics) | [20XW54](courses/20XW54.md), [20XW56](courses/20XW56.md), [20XW68](courses/20XW68.md), [20XWA2](courses/20XWA2.md) | Mine |
+| [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab) | [20XW68](courses/20XW68.md) | Mine, with credited contribution |
+| [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) | [20XW66](courses/20XW66.md), [20XW61](courses/20XW61.md) | Mine |
+| [Artifical-Intelligence](https://github.com/Prem-Dharshan/Artifical-Intelligence) | [20XW67](courses/20XW67.md), [20XW62](courses/20XW62.md) | Mine |
+| [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) | [20XW58](courses/20XW58.md), [20XW53](courses/20XW53.md) | Mine |
+| [sac](https://github.com/Prem-Dharshan/sac) | [20XW86](courses/20XW86.md), [20XW87](courses/20XW87.md) | Mine |
+| [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes) | [20XW56](courses/20XW56.md), [20XW51](courses/20XW51.md) | Mine |
+| [Unix-Packages](https://github.com/Prem-Dharshan/Unix-Packages) | [20XW56](courses/20XW56.md), [20XW45](courses/20XW45.md) | Mine |
+| [compiler-design](https://github.com/Prem-Dharshan/compiler-design) | [20XW64](courses/20XW64.md) | Mine |
+| [Software-Patterns](https://github.com/Prem-Dharshan/Software-Patterns) | [20XW63](courses/20XW63.md) | Mine |
+| [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) | [20XW57](courses/20XW57.md), [20XW52](courses/20XW52.md) | Mine |
+| [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) | [20XW46](courses/20XW46.md), [20XW42](courses/20XW42.md) | Mine |
+| [Big-Data-and-Modern-Databases](https://github.com/Prem-Dharshan/Big-Data-and-Modern-Databases) | [20XWA2](courses/20XWA2.md) | Mine |
+| [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) | [20XW38](courses/20XW38.md), [20XW32](courses/20XW32.md) | Mine |
+| [AVL_tree_ADT](https://github.com/Prem-Dharshan/AVL_tree_ADT) | [20XW26](courses/20XW26.md), [20XW23](courses/20XW23.md) | Mine |
+| [FFT](https://github.com/Prem-Dharshan/FFT) | [20XW33](courses/20XW33.md) | Mine |
+| [competitive-programming](https://github.com/Prem-Dharshan/competitive-programming) | [20XW34](courses/20XW34.md), [20XW23](courses/20XW23.md) | Mine |
+| [Computer_Organization](https://github.com/Prem-Dharshan/Computer_Organization) | [20XW25](courses/20XW25.md) | Mine |
+| [C_Codes](https://github.com/Prem-Dharshan/C_Codes) | [20XW17](courses/20XW17.md), [20XW15](courses/20XW15.md) | Mine |
+| [Python_Codes](https://github.com/Prem-Dharshan/Python_Codes) | [20XW28](courses/20XW28.md) | Mine |
+| [R-Codes](https://github.com/Prem-Dharshan/R-Codes) | [20XW47](courses/20XW47.md) | Mine |
+| [Matlab_Codes](https://github.com/Prem-Dharshan/Matlab_Codes) | [20XW33](courses/20XW33.md) | Mine |
+| [Web_Design_Codes](https://github.com/Prem-Dharshan/Web_Design_Codes) | [20XW48](courses/20XW48.md) | Mine |
+
+## Credits and related
+
+- **[20XW41-Notes](https://github.com/Prem-Dharshan/20XW41-Notes)** (notes on *The Design of the UNIX Operating System*, [20XW51](courses/20XW51.md)): the notes are the work of **Suvrat Apte**, who wrote most of them, with contributions from Noronha, Akshay Tayade, masif2002, lomot, Manish, Gowtham M and Anant Dubey, as recorded in the commit history. Credit and thanks to them. Not covered by my licence and not claimed as my work
+- **TheTollApp** in [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab): transactions feature by @aparna2004 (Aparna Sathyamurthi Thambu). Thanks
+- [ML-For-Beginners](https://github.com/Prem-Dharshan/ML-For-Beginners): my fork of Microsoft's curriculum, under its original licence
+
+<sub>Course titles, codes and topic headings are factual references to the published syllabus. The syllabus itself belongs to its publisher and is not reproduced here.</sub>
