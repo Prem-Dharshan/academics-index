@@ -28,9 +28,9 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW12](courses/20XW12.md) | English for Professional Skills | 3 | – |
 | [20XW13](courses/20XW13.md) | Applied Physics | 4 | – |
 | [20XW14](courses/20XW14.md) | Analog and Digital Electronics | 4 | – |
-| [20XW15](courses/20XW15.md) | Problem Solving and C Programming | 4 | [C_Codes](https://github.com/Prem-Dharshan/C_Codes) |
+| [20XW15](courses/20XW15.md) | Problem Solving and C Programming | 4 | [Problem-Solving-and-C-Programming](https://github.com/Prem-Dharshan/Problem-Solving-and-C-Programming) |
 | [20XW16](courses/20XW16.md) | Engineering Graphics and Geometric Modelling | 2 | – |
-| [20XW17](courses/20XW17.md) | C Programming Lab | 2 | [C_Codes](https://github.com/Prem-Dharshan/C_Codes) |
+| [20XW17](courses/20XW17.md) | C Programming Lab | 2 | [Problem-Solving-and-C-Programming](https://github.com/Prem-Dharshan/Problem-Solving-and-C-Programming) |
 | [20XW18](courses/20XW18.md) | Applied Physics and Digital Electronics Lab | 2 | – |
 
 ### Semester II
@@ -202,7 +202,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [FFT](https://github.com/Prem-Dharshan/FFT) | [20XW33](courses/20XW33.md) | Mine |
 | [competitive-programming](https://github.com/Prem-Dharshan/competitive-programming) | [20XW34](courses/20XW34.md), [20XW23](courses/20XW23.md) | Mine |
 | [Computer_Organization](https://github.com/Prem-Dharshan/Computer_Organization) | [20XW25](courses/20XW25.md) | Mine |
-| [C_Codes](https://github.com/Prem-Dharshan/C_Codes) | [20XW17](courses/20XW17.md), [20XW15](courses/20XW15.md) | Mine |
+| [Problem-Solving-and-C-Programming](https://github.com/Prem-Dharshan/Problem-Solving-and-C-Programming) | [20XW17](courses/20XW17.md), [20XW15](courses/20XW15.md) | Mine |
 | [Python_Codes](https://github.com/Prem-Dharshan/Python_Codes) | [20XW28](courses/20XW28.md) | Mine |
 | [R-Codes](https://github.com/Prem-Dharshan/R-Codes) | [20XW47](courses/20XW47.md) | Mine |
 | [Matlab_Codes](https://github.com/Prem-Dharshan/Matlab_Codes) | [20XW33](courses/20XW33.md) | Mine |
