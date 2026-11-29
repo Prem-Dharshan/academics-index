@@ -2,7 +2,7 @@
 
 Index of my coursework repositories for the **M.Sc. Software Systems** programme (2020 regulations, ten semesters, 212 credits), organised by semester and course. Each course links to a sub-index page with its topics and the repos that cover it.
 
-**27 open-source repositories · 101 courses indexed** · Author: **Prem Dharshan D**
+**28 open-source repositories · 101 courses indexed** · Author: **Prem Dharshan D**
 
 ## About my academics
 
@@ -29,7 +29,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW13](courses/20XW13.md) | Applied Physics | 4 | – |
 | [20XW14](courses/20XW14.md) | Analog and Digital Electronics | 4 | – |
 | [20XW15](courses/20XW15.md) | Problem Solving and C Programming | 4 | [Problem-Solving-and-C-Programming](https://github.com/Prem-Dharshan/Problem-Solving-and-C-Programming) |
-| [20XW16](courses/20XW16.md) | Engineering Graphics and Geometric Modelling | 2 | – |
+| [20XW16](courses/20XW16.md) | Engineering Graphics and Geometric Modelling | 2 | [Engineering-Graphics-and-Geometric-Modelling](https://github.com/Prem-Dharshan/Engineering-Graphics-and-Geometric-Modelling) |
 | [20XW17](courses/20XW17.md) | C Programming Lab | 2 | [Problem-Solving-and-C-Programming](https://github.com/Prem-Dharshan/Problem-Solving-and-C-Programming) |
 | [20XW18](courses/20XW18.md) | Applied Physics and Digital Electronics Lab | 2 | – |
 
@@ -183,6 +183,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW96](https://github.com/Prem-Dharshan/20XW96) | [20XW96](courses/20XW96.md) | AI-assisted |
 | [20XW97](https://github.com/Prem-Dharshan/20XW97) | [20XW97](courses/20XW97.md) | AI-assisted |
 | [20XW98](https://github.com/Prem-Dharshan/20XW98) | [20XW98](courses/20XW98.md) | AI-assisted |
+| [Engineering-Graphics-and-Geometric-Modelling](https://github.com/Prem-Dharshan/Engineering-Graphics-and-Geometric-Modelling) | [20XW16](courses/20XW16.md) | Mine |
 | [Theory-of-Computing](https://github.com/Prem-Dharshan/Theory-of-Computing) | [20XW54](courses/20XW54.md) | Mine |
 | [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab) | [20XW56](courses/20XW56.md) | Third-party code (James Smith), credited |
 | [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab) | [20XW68](courses/20XW68.md) | Mine, with credited contribution |
