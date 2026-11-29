@@ -2,7 +2,7 @@
 
 Index of my coursework repositories for the **M.Sc. Software Systems** programme (2020 regulations, ten semesters, 212 credits), organised by semester and course. Each course links to a sub-index page with its topics and the repos that cover it.
 
-**26 open-source repositories · 101 courses indexed** · Author: **Prem Dharshan D**
+**27 open-source repositories · 101 courses indexed** · Author: **Prem Dharshan D**
 
 ## About my academics
 
@@ -80,9 +80,9 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW51](courses/20XW51.md) | UNIX Architecture and Programming | 3 | [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes) |
 | [20XW52](courses/20XW52.md) | Java Programming | 3 | [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) |
 | [20XW53](courses/20XW53.md) | Machine Learning | 3 | [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) |
-| [20XW54](courses/20XW54.md) | Theory of Computing | 4 | [Academics](https://github.com/Prem-Dharshan/Academics) |
+| [20XW54](courses/20XW54.md) | Theory of Computing | 4 | [Theory-of-Computing](https://github.com/Prem-Dharshan/Theory-of-Computing) |
 | [20XW55](courses/20XW55.md) | Professional Elective I | – | – |
-| [20XW56](courses/20XW56.md) | UNIX Shell and System Programming Lab | 2 | [Academics](https://github.com/Prem-Dharshan/Academics), [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes), [Unix-Packages](https://github.com/Prem-Dharshan/Unix-Packages) |
+| [20XW56](courses/20XW56.md) | UNIX Shell and System Programming Lab | 2 | [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab), [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes), [Unix-Packages](https://github.com/Prem-Dharshan/Unix-Packages) |
 | [20XW57](courses/20XW57.md) | Java Programming Lab | 2 | [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) |
 | [20XW58](courses/20XW58.md) | Machine Learning Lab | 2 | [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) |
 
@@ -97,7 +97,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW65](courses/20XW65.md) | Professional Elective II | – | – |
 | [20XW66](courses/20XW66.md) | Mobile Computing Lab | 2 | [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) |
 | [20XW67](courses/20XW67.md) | Artificial Intelligence Lab | 1 | [Artifical-Intelligence](https://github.com/Prem-Dharshan/Artifical-Intelligence) |
-| [20XW68](courses/20XW68.md) | Distributed Enterprise Computing Lab | 2 | [Academics](https://github.com/Prem-Dharshan/Academics), [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab) |
+| [20XW68](courses/20XW68.md) | Distributed Enterprise Computing Lab | 2 | [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab) |
 
 ### Semester VII
 
@@ -136,7 +136,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | Code | Course | Credits | Repositories |
 |---|---|---|---|
 | [20XWA1](courses/20XWA1.md) | Modelling and Simulation | 4 | – |
-| [20XWA2](courses/20XWA2.md) | Big Data and Modern Database Systems | 4 | [Academics](https://github.com/Prem-Dharshan/Academics), [Big-Data-and-Modern-Databases](https://github.com/Prem-Dharshan/Big-Data-and-Modern-Databases) |
+| [20XWA2](courses/20XWA2.md) | Big Data and Modern Database Systems | 4 | [Big-Data-and-Modern-Databases](https://github.com/Prem-Dharshan/Big-Data-and-Modern-Databases) |
 | [20XWA3](courses/20XWA3.md) | Software Metrics | 4 | – |
 | [20XWA4](courses/20XWA4.md) | Parallel and Distributed Computing | 4 | – |
 | [20XWA5](courses/20XWA5.md) | Data Compression | 4 | – |
@@ -183,7 +183,8 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW96](https://github.com/Prem-Dharshan/20XW96) | [20XW96](courses/20XW96.md) | AI-assisted |
 | [20XW97](https://github.com/Prem-Dharshan/20XW97) | [20XW97](courses/20XW97.md) | AI-assisted |
 | [20XW98](https://github.com/Prem-Dharshan/20XW98) | [20XW98](courses/20XW98.md) | AI-assisted |
-| [Academics](https://github.com/Prem-Dharshan/Academics) | [20XW54](courses/20XW54.md), [20XW56](courses/20XW56.md), [20XW68](courses/20XW68.md), [20XWA2](courses/20XWA2.md) | Mine |
+| [Theory-of-Computing](https://github.com/Prem-Dharshan/Theory-of-Computing) | [20XW54](courses/20XW54.md) | Mine |
+| [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab) | [20XW56](courses/20XW56.md) | Third-party code (James Smith), credited |
 | [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab) | [20XW68](courses/20XW68.md) | Mine, with credited contribution |
 | [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) | [20XW66](courses/20XW66.md), [20XW61](courses/20XW61.md) | Mine |
 | [Artifical-Intelligence](https://github.com/Prem-Dharshan/Artifical-Intelligence) | [20XW67](courses/20XW67.md), [20XW62](courses/20XW62.md) | Mine |
@@ -209,6 +210,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 
 ## Credits and related
 
+- **[UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab)** ([20XW56](courses/20XW56.md)): the code is from *Build Your Own Redis with C/C++* by **James Smith** ([build-your-own.org](https://build-your-own.org/redis/)), not my work and not covered by my licence.
 - **[20XW41-Notes](https://github.com/Prem-Dharshan/20XW41-Notes)** (notes on *The Design of the UNIX Operating System*, [20XW51](courses/20XW51.md)): the notes are the work of **Suvrat Apte**, who wrote most of them, with contributions from Noronha, Akshay Tayade, masif2002, lomot, Manish, Gowtham M and Anant Dubey, as recorded in the commit history. Credit and thanks to them. Not covered by my licence and not claimed as my work
 - **TheTollApp** in [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab): transactions feature by @aparna2004 (Aparna Sathyamurthi Thambu). Thanks
 - [ML-For-Beginners](https://github.com/Prem-Dharshan/ML-For-Beginners): my fork of Microsoft's curriculum, under its original licence
