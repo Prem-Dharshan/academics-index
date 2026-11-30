@@ -39,10 +39,10 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 |---|---|---|---|
 | [20XW21](courses/20XW21.md) | Linear Algebra | 4 | – |
 | [20XW22](courses/20XW22.md) | Discrete Structures | 4 | – |
-| [20XW23](courses/20XW23.md) | Data Structures and Algorithms | 3 | [AVL_tree_ADT](https://github.com/Prem-Dharshan/AVL_tree_ADT), [competitive-programming](https://github.com/Prem-Dharshan/competitive-programming) |
+| [20XW23](courses/20XW23.md) | Data Structures and Algorithms | 3 | – |
 | [20XW24](courses/20XW24.md) | Object Oriented Programming | 3 | – |
 | [20XW25](courses/20XW25.md) | Computer Organization | 3 | [Computer_Organization](https://github.com/Prem-Dharshan/Computer_Organization) |
-| [20XW26](courses/20XW26.md) | Data Structures Lab | 2 | [AVL_tree_ADT](https://github.com/Prem-Dharshan/AVL_tree_ADT) |
+| [20XW26](courses/20XW26.md) | Data Structures Lab | 2 | [Data-Structures-Lab](https://github.com/Prem-Dharshan/Data-Structures-Lab) |
 | [20XW27](courses/20XW27.md) | Object Computing Lab | 2 | – |
 | [20XW28](courses/20XW28.md) | Python Programming Lab | 2 | [Python_Codes](https://github.com/Prem-Dharshan/Python_Codes) |
 | [20XW29](courses/20XW29.md) | Personality and Character Development | – | – |
@@ -54,9 +54,9 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW31](courses/20XW31.md) | Probability and Statistics | 4 | – |
 | [20XW32](courses/20XW32.md) | Database Management System | 3 | [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) |
 | [20XW33](courses/20XW33.md) | Transform Techniques | 4 | [FFT](https://github.com/Prem-Dharshan/FFT), [Matlab_Codes](https://github.com/Prem-Dharshan/Matlab_Codes) |
-| [20XW34](courses/20XW34.md) | Design and Analysis of Algorithms | 3 | [competitive-programming](https://github.com/Prem-Dharshan/competitive-programming) |
+| [20XW34](courses/20XW34.md) | Design and Analysis of Algorithms | 3 | – |
 | [20XW35](courses/20XW35.md) | Microprocessor and Embedded Systems | 3 | – |
-| [20XW36](courses/20XW36.md) | Design and Analysis of Algorithms Lab | 2 | – |
+| [20XW36](courses/20XW36.md) | Design and Analysis of Algorithms Lab | 2 | [AVL_tree_ADT](https://github.com/Prem-Dharshan/AVL_tree_ADT) |
 | [20XW37](courses/20XW37.md) | Embedded Systems Lab | 2 | – |
 | [20XW38](courses/20XW38.md) | RDBMS Lab | 2 | [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) |
 
@@ -199,9 +199,9 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) | [20XW46](courses/20XW46.md), [20XW42](courses/20XW42.md) | Mine |
 | [Big-Data-and-Modern-Databases](https://github.com/Prem-Dharshan/Big-Data-and-Modern-Databases) | [20XWA2](courses/20XWA2.md) | Mine |
 | [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) | [20XW38](courses/20XW38.md), [20XW32](courses/20XW32.md) | Mine |
-| [AVL_tree_ADT](https://github.com/Prem-Dharshan/AVL_tree_ADT) | [20XW26](courses/20XW26.md), [20XW23](courses/20XW23.md) | Mine |
+| [AVL_tree_ADT](https://github.com/Prem-Dharshan/AVL_tree_ADT) | [20XW36](courses/20XW36.md) | Mine |
+| [Data-Structures-Lab](https://github.com/Prem-Dharshan/Data-Structures-Lab) | [20XW26](courses/20XW26.md) | Mine, with credited contribution |
 | [FFT](https://github.com/Prem-Dharshan/FFT) | [20XW33](courses/20XW33.md) | Mine |
-| [competitive-programming](https://github.com/Prem-Dharshan/competitive-programming) | [20XW34](courses/20XW34.md), [20XW23](courses/20XW23.md) | Mine |
 | [Computer_Organization](https://github.com/Prem-Dharshan/Computer_Organization) | [20XW25](courses/20XW25.md) | Mine |
 | [Problem-Solving-and-C-Programming](https://github.com/Prem-Dharshan/Problem-Solving-and-C-Programming) | [20XW17](courses/20XW17.md), [20XW15](courses/20XW15.md) | Mine |
 | [Python_Codes](https://github.com/Prem-Dharshan/Python_Codes) | [20XW28](courses/20XW28.md) | Mine |
