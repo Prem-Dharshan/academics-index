@@ -2,7 +2,7 @@
 
 Index of my coursework repositories for the **M.Sc. Software Systems** programme (2020 regulations, ten semesters, 212 credits), organised by semester and course. Each course links to a sub-index page with its topics and the repos that cover it.
 
-**28 open-source repositories · 101 courses indexed** · Author: **Prem Dharshan D**
+**29 open-source repositories · 101 courses indexed** · Author: **Prem Dharshan D**
 
 ## About my academics
 
@@ -43,7 +43,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW24](courses/20XW24.md) | Object Oriented Programming | 3 | – |
 | [20XW25](courses/20XW25.md) | Computer Organization | 3 | [Computer_Organization](https://github.com/Prem-Dharshan/Computer_Organization) |
 | [20XW26](courses/20XW26.md) | Data Structures Lab | 2 | [Data-Structures-Lab](https://github.com/Prem-Dharshan/Data-Structures-Lab) |
-| [20XW27](courses/20XW27.md) | Object Computing Lab | 2 | – |
+| [20XW27](courses/20XW27.md) | Object Computing Lab | 2 | [Object-Computing-Lab](https://github.com/Prem-Dharshan/Object-Computing-Lab) |
 | [20XW28](courses/20XW28.md) | Python Programming Lab | 2 | [Python_Codes](https://github.com/Prem-Dharshan/Python_Codes) |
 | [20XW29](courses/20XW29.md) | Personality and Character Development | – | – |
 
@@ -201,6 +201,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) | [20XW38](courses/20XW38.md), [20XW32](courses/20XW32.md) | Mine |
 | [AVL_tree_ADT](https://github.com/Prem-Dharshan/AVL_tree_ADT) | [20XW36](courses/20XW36.md) | Mine |
 | [Data-Structures-Lab](https://github.com/Prem-Dharshan/Data-Structures-Lab) | [20XW26](courses/20XW26.md) | Mine, with credited contributions |
+| [Object-Computing-Lab](https://github.com/Prem-Dharshan/Object-Computing-Lab) | [20XW27](courses/20XW27.md) | Mine |
 | [FFT](https://github.com/Prem-Dharshan/FFT) | [20XW33](courses/20XW33.md) | Mine |
 | [Computer_Organization](https://github.com/Prem-Dharshan/Computer_Organization) | [20XW25](courses/20XW25.md) | Mine |
 | [Problem-Solving-and-C-Programming](https://github.com/Prem-Dharshan/Problem-Solving-and-C-Programming) | [20XW17](courses/20XW17.md), [20XW15](courses/20XW15.md) | Mine |
