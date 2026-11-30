@@ -127,9 +127,9 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW93](courses/20XW93.md) | Deep Learning | 3 | – |
 | [20XW94](courses/20XW94.md) | Professional Elective IV | – | – |
 | [20XW95](courses/20XW95.md) | Open Elective II | – | – |
-| [20XW96](courses/20XW96.md) | Deep Learning Lab | 2 | [20XW96](https://github.com/Prem-Dharshan/20XW96) |
-| [20XW97](courses/20XW97.md) | Computer Vision Lab | 2 | [20XW97](https://github.com/Prem-Dharshan/20XW97) |
-| [20XW98](courses/20XW98.md) | Functional Programming Lab | 2 | [20XW98](https://github.com/Prem-Dharshan/20XW98) |
+| [20XW96](courses/20XW96.md) | Deep Learning Lab | 2 | [Deep-Learning-Lab](https://github.com/Prem-Dharshan/Deep-Learning-Lab) |
+| [20XW97](courses/20XW97.md) | Computer Vision Lab | 2 | [Computer-Vision-Lab](https://github.com/Prem-Dharshan/Computer-Vision-Lab) |
+| [20XW98](courses/20XW98.md) | Functional Programming Lab | 2 | [Functional-Programming-Lab](https://github.com/Prem-Dharshan/Functional-Programming-Lab) |
 
 ### Electives
 
@@ -180,9 +180,9 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 
 | Repository | Courses | Authorship |
 |---|---|---|
-| [20XW96](https://github.com/Prem-Dharshan/20XW96) | [20XW96](courses/20XW96.md) | AI-assisted |
-| [20XW97](https://github.com/Prem-Dharshan/20XW97) | [20XW97](courses/20XW97.md) | AI-assisted |
-| [20XW98](https://github.com/Prem-Dharshan/20XW98) | [20XW98](courses/20XW98.md) | AI-assisted |
+| [Deep-Learning-Lab](https://github.com/Prem-Dharshan/Deep-Learning-Lab) | [20XW96](courses/20XW96.md) | AI-assisted |
+| [Computer-Vision-Lab](https://github.com/Prem-Dharshan/Computer-Vision-Lab) | [20XW97](courses/20XW97.md) | AI-assisted |
+| [Functional-Programming-Lab](https://github.com/Prem-Dharshan/Functional-Programming-Lab) | [20XW98](courses/20XW98.md) | AI-assisted |
 | [Engineering-Graphics-and-Geometric-Modelling](https://github.com/Prem-Dharshan/Engineering-Graphics-and-Geometric-Modelling) | [20XW16](courses/20XW16.md) | Mine |
 | [Theory-of-Computing](https://github.com/Prem-Dharshan/Theory-of-Computing) | [20XW54](courses/20XW54.md) | Mine |
 | [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab) | [20XW56](courses/20XW56.md) | Third-party code (James Smith), credited |
