@@ -200,7 +200,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [Big-Data-and-Modern-Databases](https://github.com/Prem-Dharshan/Big-Data-and-Modern-Databases) | [20XWA2](courses/20XWA2.md) | Mine |
 | [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) | [20XW38](courses/20XW38.md), [20XW32](courses/20XW32.md) | Mine |
 | [AVL_tree_ADT](https://github.com/Prem-Dharshan/AVL_tree_ADT) | [20XW36](courses/20XW36.md) | Mine |
-| [Data-Structures-Lab](https://github.com/Prem-Dharshan/Data-Structures-Lab) | [20XW26](courses/20XW26.md) | Mine, with credited contribution |
+| [Data-Structures-Lab](https://github.com/Prem-Dharshan/Data-Structures-Lab) | [20XW26](courses/20XW26.md) | Mine, with credited contributions |
 | [FFT](https://github.com/Prem-Dharshan/FFT) | [20XW33](courses/20XW33.md) | Mine |
 | [Computer_Organization](https://github.com/Prem-Dharshan/Computer_Organization) | [20XW25](courses/20XW25.md) | Mine |
 | [Problem-Solving-and-C-Programming](https://github.com/Prem-Dharshan/Problem-Solving-and-C-Programming) | [20XW17](courses/20XW17.md), [20XW15](courses/20XW15.md) | Mine |
