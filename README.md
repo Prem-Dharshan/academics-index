@@ -2,7 +2,7 @@
 
 Index of my coursework repositories for the **M.Sc. Software Systems** programme (2020 regulations, ten semesters, 212 credits), organised by semester and course. Each course links to a sub-index page with its topics and the repos that cover it.
 
-**30 open-source repositories · 101 courses indexed** · Author: **Prem Dharshan D**
+**29 open-source repositories · 101 courses indexed** · Author: **Prem Dharshan D**
 
 ## About my academics
 
@@ -68,7 +68,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW42](courses/20XW42.md) | Computer Networks and TCP/IP | 3 | [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) |
 | [20XW43](courses/20XW43.md) | Operations Research | 4 | – |
 | [20XW44](courses/20XW44.md) | Software Engineering Techniques | 4 | – |
-| [20XW45](courses/20XW45.md) | Operating Systems | 4 | [Unix-Packages](https://github.com/Prem-Dharshan/Unix-Packages) |
+| [20XW45](courses/20XW45.md) | Operating Systems | 4 | – |
 | [20XW46](courses/20XW46.md) | Computer Networks and TCP/IP Lab | 2 | [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) |
 | [20XW47](courses/20XW47.md) | Mathematical Computing Lab (with R) | 2 | [Mathematical-Computing-Lab](https://github.com/Prem-Dharshan/Mathematical-Computing-Lab) |
 | [20XW48](courses/20XW48.md) | Web Designing Lab | 2 | [Web_Design_Codes](https://github.com/Prem-Dharshan/Web_Design_Codes) |
@@ -82,7 +82,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW53](courses/20XW53.md) | Machine Learning | 3 | [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) |
 | [20XW54](courses/20XW54.md) | Theory of Computing | 4 | [Theory-of-Computing](https://github.com/Prem-Dharshan/Theory-of-Computing) |
 | [20XW55](courses/20XW55.md) | Professional Elective I | – | – |
-| [20XW56](courses/20XW56.md) | UNIX Shell and System Programming Lab | 2 | [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab), [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes), [Unix-Packages](https://github.com/Prem-Dharshan/Unix-Packages) |
+| [20XW56](courses/20XW56.md) | UNIX Shell and System Programming Lab | 2 | [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab), [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes) |
 | [20XW57](courses/20XW57.md) | Java Programming Lab | 2 | [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) |
 | [20XW58](courses/20XW58.md) | Machine Learning Lab | 2 | [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) |
 
@@ -192,7 +192,6 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) | [20XW58](courses/20XW58.md), [20XW53](courses/20XW53.md) | Mine |
 | [sac](https://github.com/Prem-Dharshan/sac) | [20XW86](courses/20XW86.md), [20XW87](courses/20XW87.md) | Mine |
 | [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes) | [20XW56](courses/20XW56.md), [20XW51](courses/20XW51.md) | Mine |
-| [Unix-Packages](https://github.com/Prem-Dharshan/Unix-Packages) | [20XW56](courses/20XW56.md), [20XW45](courses/20XW45.md) | Mine |
 | [compiler-design](https://github.com/Prem-Dharshan/compiler-design) | [20XW64](courses/20XW64.md) | Mine |
 | [Software-Patterns](https://github.com/Prem-Dharshan/Software-Patterns) | [20XW63](courses/20XW63.md) | Mine |
 | [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) | [20XW57](courses/20XW57.md), [20XW52](courses/20XW52.md) | Mine |
