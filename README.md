@@ -71,7 +71,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW45](courses/20XW45.md) | Operating Systems | 4 | – |
 | [20XW46](courses/20XW46.md) | Computer Networks and TCP/IP Lab | 2 | [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) |
 | [20XW47](courses/20XW47.md) | Mathematical Computing Lab (with R) | 2 | [Mathematical-Computing-Lab](https://github.com/Prem-Dharshan/Mathematical-Computing-Lab) |
-| [20XW48](courses/20XW48.md) | Web Designing Lab | 2 | [Web_Design_Codes](https://github.com/Prem-Dharshan/Web_Design_Codes) |
+| [20XW48](courses/20XW48.md) | Web Designing Lab | 2 | [Web-Designing-Lab](https://github.com/Prem-Dharshan/Web-Designing-Lab) |
 
 ### Semester V
 
@@ -208,7 +208,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [Problem-Solving-and-C-Programming](https://github.com/Prem-Dharshan/Problem-Solving-and-C-Programming) | [20XW17](courses/20XW17.md), [20XW15](courses/20XW15.md) | Mine |
 | [Python-Programming-Lab](https://github.com/Prem-Dharshan/Python-Programming-Lab) | [20XW28](courses/20XW28.md) | Mine |
 | [Mathematical-Computing-Lab](https://github.com/Prem-Dharshan/Mathematical-Computing-Lab) | [20XW47](courses/20XW47.md) | Mine |
-| [Web_Design_Codes](https://github.com/Prem-Dharshan/Web_Design_Codes) | [20XW48](courses/20XW48.md) | Mine |
+| [Web-Designing-Lab](https://github.com/Prem-Dharshan/Web-Designing-Lab) | [20XW48](courses/20XW48.md) | Mine |
 
 ## Credits and related
 
