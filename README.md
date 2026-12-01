@@ -2,7 +2,7 @@
 
 Index of my coursework repositories for the **M.Sc. Software Systems** programme (2020 regulations, ten semesters, 212 credits), organised by semester and course. Each course links to a sub-index page with its topics and the repos that cover it.
 
-**30 open-source repositories · 101 courses indexed** · Author: **Prem Dharshan D**
+**31 open-source repositories · 101 courses indexed** · Author: **Prem Dharshan D**
 
 ## About my academics
 
@@ -58,7 +58,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW35](courses/20XW35.md) | Microprocessor and Embedded Systems | 3 | – |
 | [20XW36](courses/20XW36.md) | Design and Analysis of Algorithms Lab | 2 | [Design-and-Analysis-of-Algorithms-Lab](https://github.com/Prem-Dharshan/Design-and-Analysis-of-Algorithms-Lab) |
 | [20XW37](courses/20XW37.md) | Embedded Systems Lab | 2 | [Embedded-Systems-Lab](https://github.com/Prem-Dharshan/Embedded-Systems-Lab) |
-| [20XW38](courses/20XW38.md) | RDBMS Lab | 2 | [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) |
+| [20XW38](courses/20XW38.md) | RDBMS Lab | 2 | [RDBMS-Lab](https://github.com/Prem-Dharshan/RDBMS-Lab) |
 
 ### Semester IV
 
@@ -198,8 +198,9 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) | [20XW57](courses/20XW57.md), [20XW52](courses/20XW52.md) | Mine |
 | [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) | [20XW46](courses/20XW46.md), [20XW42](courses/20XW42.md) | Mine |
 | [Big-Data-and-Modern-Databases](https://github.com/Prem-Dharshan/Big-Data-and-Modern-Databases) | [20XWA2](courses/20XWA2.md) | Mine |
-| [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) | [20XW38](courses/20XW38.md), [20XW32](courses/20XW32.md) | Mine |
+| [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) | [20XW32](courses/20XW32.md) | Mine |
 | [Embedded-Systems-Lab](https://github.com/Prem-Dharshan/Embedded-Systems-Lab) | [20XW37](courses/20XW37.md) | Mine |
+| [RDBMS-Lab](https://github.com/Prem-Dharshan/RDBMS-Lab) | [20XW38](courses/20XW38.md) | Mine |
 | [Design-and-Analysis-of-Algorithms-Lab](https://github.com/Prem-Dharshan/Design-and-Analysis-of-Algorithms-Lab) | [20XW36](courses/20XW36.md) | Mine |
 | [Data-Structures-Lab](https://github.com/Prem-Dharshan/Data-Structures-Lab) | [20XW26](courses/20XW26.md) | Mine, with credited contributions |
 | [Object-Computing-Lab](https://github.com/Prem-Dharshan/Object-Computing-Lab) | [20XW27](courses/20XW27.md) | Mine |
