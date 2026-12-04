@@ -65,11 +65,11 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | Code | Course | Credits | Repositories |
 |---|---|---|---|
 | [20XW41](courses/20XW41.md) | Accounting and Financial Management | 4 | – |
-| [20XW42](courses/20XW42.md) | Computer Networks and TCP/IP | 3 | [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) |
+| [20XW42](courses/20XW42.md) | Computer Networks and TCP/IP | 3 | [Computer-Networks-Lab](https://github.com/Prem-Dharshan/Computer-Networks-Lab) |
 | [20XW43](courses/20XW43.md) | Operations Research | 4 | – |
 | [20XW44](courses/20XW44.md) | Software Engineering Techniques | 4 | – |
 | [20XW45](courses/20XW45.md) | Operating Systems | 4 | – |
-| [20XW46](courses/20XW46.md) | Computer Networks and TCP/IP Lab | 2 | [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) |
+| [20XW46](courses/20XW46.md) | Computer Networks and TCP/IP Lab | 2 | [Computer-Networks-Lab](https://github.com/Prem-Dharshan/Computer-Networks-Lab) |
 | [20XW47](courses/20XW47.md) | Mathematical Computing Lab (with R) | 2 | [Mathematical-Computing-Lab](https://github.com/Prem-Dharshan/Mathematical-Computing-Lab) |
 | [20XW48](courses/20XW48.md) | Web Designing Lab | 2 | [Web-Designing-Lab](https://github.com/Prem-Dharshan/Web-Designing-Lab) |
 
@@ -195,7 +195,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [compiler-design](https://github.com/Prem-Dharshan/compiler-design) | [20XW64](courses/20XW64.md) | Mine |
 | [Software-Patterns](https://github.com/Prem-Dharshan/Software-Patterns) | [20XW63](courses/20XW63.md) | Mine |
 | [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) | [20XW57](courses/20XW57.md), [20XW52](courses/20XW52.md) | Mine |
-| [Computer_Network_Codes](https://github.com/Prem-Dharshan/Computer_Network_Codes) | [20XW46](courses/20XW46.md), [20XW42](courses/20XW42.md) | Mine |
+| [Computer-Networks-Lab](https://github.com/Prem-Dharshan/Computer-Networks-Lab) | [20XW46](courses/20XW46.md), [20XW42](courses/20XW42.md) | Mine |
 | [Big-Data-and-Modern-Databases](https://github.com/Prem-Dharshan/Big-Data-and-Modern-Databases) | [20XWA2](courses/20XWA2.md) | Mine |
 | [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) | [20XW32](courses/20XW32.md) | Mine |
 | [Embedded-Systems-Lab](https://github.com/Prem-Dharshan/Embedded-Systems-Lab) | [20XW37](courses/20XW37.md) | Mine |
