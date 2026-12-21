@@ -2,7 +2,7 @@
 
 Index of my coursework repositories for the **M.Sc. Software Systems** programme (2020 regulations, ten semesters, 212 credits), organised by semester and course. Each course links to a sub-index page with its topics and the repos that cover it.
 
-**33 open-source repositories · 102 courses indexed** · Author: **Prem Dharshan D**
+**36 open-source repositories (+6 private packages) · 102 courses indexed** · Author: **Prem Dharshan D**
 
 ## About my academics
 
@@ -42,9 +42,9 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW23](courses/20XW23.md) | Data Structures and Algorithms | 3 | – |
 | [20XW24](courses/20XW24.md) | Object Oriented Programming | 3 | – |
 | [20XW25](courses/20XW25.md) | Computer Organization | 3 | [Computer-Organization](https://github.com/Prem-Dharshan/Computer-Organization) |
-| [20XW26](courses/20XW26.md) | Data Structures Lab | 2 | [Data-Structures-Lab](https://github.com/Prem-Dharshan/Data-Structures-Lab) |
-| [20XW27](courses/20XW27.md) | Object Computing Lab | 2 | [Object-Computing-Lab](https://github.com/Prem-Dharshan/Object-Computing-Lab) |
-| [20XW28](courses/20XW28.md) | Python Programming Lab | 2 | [Python-Programming-Lab](https://github.com/Prem-Dharshan/Python-Programming-Lab) |
+| [20XW26](courses/20XW26.md) | Data Structures Lab | 2 | [Data-Structures-Lab](https://github.com/Prem-Dharshan/Data-Structures-Lab), [PINS-traversal](https://github.com/Prem-Dharshan/PINS-traversal) (package, private) |
+| [20XW27](courses/20XW27.md) | Object Computing Lab | 2 | [Object-Computing-Lab](https://github.com/Prem-Dharshan/Object-Computing-Lab), [Apollo](https://github.com/Prem-Dharshan/Apollo) (package, private) |
+| [20XW28](courses/20XW28.md) | Python Programming Lab | 2 | [Python-Programming-Lab](https://github.com/Prem-Dharshan/Python-Programming-Lab), [PSG_CoE](https://github.com/Prem-Dharshan/PSG_CoE) (package, private) |
 | [20XW29](courses/20XW29.md) | Personality and Character Development | – | – |
 
 ### Semester III
@@ -58,7 +58,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW35](courses/20XW35.md) | Microprocessor and Embedded Systems | 3 | – |
 | [20XW36](courses/20XW36.md) | Design and Analysis of Algorithms Lab | 2 | [Design-and-Analysis-of-Algorithms-Lab](https://github.com/Prem-Dharshan/Design-and-Analysis-of-Algorithms-Lab) |
 | [20XW37](courses/20XW37.md) | Embedded Systems Lab | 2 | [Embedded-Systems-Lab](https://github.com/Prem-Dharshan/Embedded-Systems-Lab) |
-| [20XW38](courses/20XW38.md) | RDBMS Lab | 2 | [RDBMS-Lab](https://github.com/Prem-Dharshan/RDBMS-Lab) |
+| [20XW38](courses/20XW38.md) | RDBMS Lab | 2 | [RDBMS-Lab](https://github.com/Prem-Dharshan/RDBMS-Lab), [peep-your-peeps](https://github.com/Prem-Dharshan/peep-your-peeps) (package, private) |
 
 ### Semester IV
 
@@ -70,8 +70,8 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW44](courses/20XW44.md) | Software Engineering Techniques | 4 | – |
 | [20XW45](courses/20XW45.md) | Operating Systems | 4 | [Operating-Systems-Lab](https://github.com/Prem-Dharshan/Operating-Systems-Lab) |
 | [20XW46](courses/20XW46.md) | Computer Networks and TCP/IP Lab | 2 | [Computer-Networks-Lab](https://github.com/Prem-Dharshan/Computer-Networks-Lab) |
-| [20XW47](courses/20XW47.md) | Mathematical Computing Lab (with R) | 2 | [Mathematical-Computing-Lab](https://github.com/Prem-Dharshan/Mathematical-Computing-Lab) |
-| [20XW48](courses/20XW48.md) | Web Designing Lab | 2 | [Web-Designing-Lab](https://github.com/Prem-Dharshan/Web-Designing-Lab) |
+| [20XW47](courses/20XW47.md) | Mathematical Computing Lab (with R) | 2 | [Mathematical-Computing-Lab](https://github.com/Prem-Dharshan/Mathematical-Computing-Lab), [Optimization-of-Weyerhaeuser-log-mill-operations](https://github.com/Prem-Dharshan/Optimization-of-Weyerhaeuser-log-mill-operations) (package) |
+| [20XW48](courses/20XW48.md) | Web Designing Lab | 2 | [Web-Designing-Lab](https://github.com/Prem-Dharshan/Web-Designing-Lab), [celluloid-symphony](https://github.com/Prem-Dharshan/celluloid-symphony) (package) |
 
 ### Semester V
 
@@ -83,8 +83,8 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW54](courses/20XW54.md) | Theory of Computing | 4 | [Theory-of-Computing](https://github.com/Prem-Dharshan/Theory-of-Computing) |
 | [20XW55](courses/20XW55.md) | Professional Elective I | – | – |
 | [20XW56](courses/20XW56.md) | UNIX Shell and System Programming Lab | 2 | [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab), [UNIX-Programming](https://github.com/Prem-Dharshan/UNIX-Programming) |
-| [20XW57](courses/20XW57.md) | Java Programming Lab | 2 | [Java-Programming](https://github.com/Prem-Dharshan/Java-Programming) |
-| [20XW58](courses/20XW58.md) | Machine Learning Lab | 2 | [Machine-Learning](https://github.com/Prem-Dharshan/Machine-Learning) |
+| [20XW57](courses/20XW57.md) | Java Programming Lab | 2 | [Java-Programming](https://github.com/Prem-Dharshan/Java-Programming), [WalletApp](https://github.com/Prem-Dharshan/WalletApp) (package, private) |
+| [20XW58](courses/20XW58.md) | Machine Learning Lab | 2 | [Machine-Learning](https://github.com/Prem-Dharshan/Machine-Learning), [Robotic-Mobile-Fulfillment-System](https://github.com/Prem-Dharshan/Robotic-Mobile-Fulfillment-System) (package) |
 
 ### Semester VI
 
@@ -93,7 +93,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW61](courses/20XW61.md) | Mobile Computing | 3 | [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) |
 | [20XW62](courses/20XW62.md) | Artificial Intelligence | 3 | [Artificial-Intelligence](https://github.com/Prem-Dharshan/Artificial-Intelligence) |
 | [20XW63](courses/20XW63.md) | Software Patterns | 4 | [Software-Patterns](https://github.com/Prem-Dharshan/Software-Patterns) |
-| [20XW64](courses/20XW64.md) | Principles of Compiler Design | 4 | [Compiler-Design](https://github.com/Prem-Dharshan/Compiler-Design) |
+| [20XW64](courses/20XW64.md) | Principles of Compiler Design | 4 | [Compiler-Design](https://github.com/Prem-Dharshan/Compiler-Design), [compiler.dpd](https://github.com/Prem-Dharshan/compiler.dpd) (package, private) |
 | [20XW65](courses/20XW65.md) | Professional Elective II | – | – |
 | [20XW66](courses/20XW66.md) | Mobile Computing Lab | 2 | [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) |
 | [20XW67](courses/20XW67.md) | Artificial Intelligence Lab | 1 | [Artificial-Intelligence](https://github.com/Prem-Dharshan/Artificial-Intelligence) |
@@ -179,6 +179,8 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 
 ## Index by repository
 
+**Packages** are the end-of-course projects of lab courses. Private repositories are listed for completeness; their links work only for the owner.
+
 | Repository | Courses | Authorship |
 |---|---|---|
 | [Data-Visualization](https://github.com/Prem-Dharshan/Data-Visualization) | [20XWO8](courses/20XWO8.md) | Mine, AI-assisted field guide |
@@ -214,6 +216,15 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [Python-Programming-Lab](https://github.com/Prem-Dharshan/Python-Programming-Lab) | [20XW28](courses/20XW28.md) | Mine |
 | [Mathematical-Computing-Lab](https://github.com/Prem-Dharshan/Mathematical-Computing-Lab) | [20XW47](courses/20XW47.md) | Mine |
 | [Web-Designing-Lab](https://github.com/Prem-Dharshan/Web-Designing-Lab) | [20XW48](courses/20XW48.md) | Mine |
+| [celluloid-symphony](https://github.com/Prem-Dharshan/celluloid-symphony) | [20XW48](courses/20XW48.md) | Mine · package |
+| [Robotic-Mobile-Fulfillment-System](https://github.com/Prem-Dharshan/Robotic-Mobile-Fulfillment-System) | [20XW58](courses/20XW58.md) | Mine · package |
+| [Apollo](https://github.com/Prem-Dharshan/Apollo) | [20XW27](courses/20XW27.md) | Mine · package · private |
+| [compiler.dpd](https://github.com/Prem-Dharshan/compiler.dpd) | [20XW64](courses/20XW64.md) | Mine · package · private |
+| [PINS-traversal](https://github.com/Prem-Dharshan/PINS-traversal) | [20XW26](courses/20XW26.md) | Mine · package · private |
+| [WalletApp](https://github.com/Prem-Dharshan/WalletApp) | [20XW57](courses/20XW57.md) | Mine · package · private |
+| [Optimization-of-Weyerhaeuser-log-mill-operations](https://github.com/Prem-Dharshan/Optimization-of-Weyerhaeuser-log-mill-operations) | [20XW47](courses/20XW47.md) | Mine · package |
+| [PSG_CoE](https://github.com/Prem-Dharshan/PSG_CoE) | [20XW28](courses/20XW28.md) | Mine · package · private |
+| [peep-your-peeps](https://github.com/Prem-Dharshan/peep-your-peeps) | [20XW38](courses/20XW38.md) | Mine · package · private |
 
 ## Credits and related
 
