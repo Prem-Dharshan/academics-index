@@ -91,12 +91,12 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | Code | Course | Credits | Repositories |
 |---|---|---|---|
 | [20XW61](courses/20XW61.md) | Mobile Computing | 3 | [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) |
-| [20XW62](courses/20XW62.md) | Artificial Intelligence | 3 | [Artifical-Intelligence](https://github.com/Prem-Dharshan/Artifical-Intelligence) |
+| [20XW62](courses/20XW62.md) | Artificial Intelligence | 3 | [Artificial-Intelligence](https://github.com/Prem-Dharshan/Artificial-Intelligence) |
 | [20XW63](courses/20XW63.md) | Software Patterns | 4 | [Software-Patterns](https://github.com/Prem-Dharshan/Software-Patterns) |
-| [20XW64](courses/20XW64.md) | Principles of Compiler Design | 4 | [compiler-design](https://github.com/Prem-Dharshan/compiler-design) |
+| [20XW64](courses/20XW64.md) | Principles of Compiler Design | 4 | [Compiler-Design](https://github.com/Prem-Dharshan/Compiler-Design) |
 | [20XW65](courses/20XW65.md) | Professional Elective II | – | – |
 | [20XW66](courses/20XW66.md) | Mobile Computing Lab | 2 | [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) |
-| [20XW67](courses/20XW67.md) | Artificial Intelligence Lab | 1 | [Artifical-Intelligence](https://github.com/Prem-Dharshan/Artifical-Intelligence) |
+| [20XW67](courses/20XW67.md) | Artificial Intelligence Lab | 1 | [Artificial-Intelligence](https://github.com/Prem-Dharshan/Artificial-Intelligence) |
 | [20XW68](courses/20XW68.md) | Distributed Enterprise Computing Lab | 2 | [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab) |
 
 ### Semester VII
@@ -188,11 +188,11 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab) | [20XW56](courses/20XW56.md) | Pointer only; third-party code (James Smith) removed, credited and linked |
 | [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab) | [20XW68](courses/20XW68.md) | Mine, with credited contribution |
 | [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) | [20XW66](courses/20XW66.md), [20XW61](courses/20XW61.md) | Mine |
-| [Artifical-Intelligence](https://github.com/Prem-Dharshan/Artifical-Intelligence) | [20XW67](courses/20XW67.md), [20XW62](courses/20XW62.md) | Mine |
+| [Artificial-Intelligence](https://github.com/Prem-Dharshan/Artificial-Intelligence) | [20XW67](courses/20XW67.md), [20XW62](courses/20XW62.md) | Mine |
 | [Machine-Learning](https://github.com/Prem-Dharshan/Machine-Learning) | [20XW58](courses/20XW58.md), [20XW53](courses/20XW53.md) | Mine |
 | [sac](https://github.com/Prem-Dharshan/sac) | [20XW86](courses/20XW86.md), [20XW87](courses/20XW87.md) | Mine |
 | [UNIX-Programming](https://github.com/Prem-Dharshan/UNIX-Programming) | [20XW56](courses/20XW56.md), [20XW51](courses/20XW51.md) | Mine |
-| [compiler-design](https://github.com/Prem-Dharshan/compiler-design) | [20XW64](courses/20XW64.md) | Mine |
+| [Compiler-Design](https://github.com/Prem-Dharshan/Compiler-Design) | [20XW64](courses/20XW64.md) | Mine |
 | [Software-Patterns](https://github.com/Prem-Dharshan/Software-Patterns) | [20XW63](courses/20XW63.md) | Mine |
 | [Java-Programming](https://github.com/Prem-Dharshan/Java-Programming) | [20XW57](courses/20XW57.md), [20XW52](courses/20XW52.md) | Mine |
 | [Computer-Networks-Lab](https://github.com/Prem-Dharshan/Computer-Networks-Lab) | [20XW46](courses/20XW46.md), [20XW42](courses/20XW42.md) | Mine |
