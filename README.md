@@ -127,10 +127,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW93](courses/20XW93.md) | Deep Learning | 3 | – |
 | [20XW94](courses/20XW94.md) | Professional Elective IV | – | – |
 | [20XW95](courses/20XW95.md) | Open Elective II | – | – |
-| [20XW96](courses/20XW96.md) | Deep Learning Lab | 2 | [Data-Mining-Lab](https://github.com/Prem-Dharshan/Data-Mining-Lab) | [20XW87](courses/20XW87.md) | Mine |
-| [Information-Retrieval-Lab](https://github.com/Prem-Dharshan/Information-Retrieval-Lab) | [20XW86](courses/20XW86.md) | Mine, with credited contributions |
-| [Natural-Language-Processing-Lab](https://github.com/Prem-Dharshan/Natural-Language-Processing-Lab) | [20XWAG](courses/20XWAG.md) | Mine |
-| [Deep-Learning-Lab](https://github.com/Prem-Dharshan/Deep-Learning-Lab) |
+| [20XW96](courses/20XW96.md) | Deep Learning Lab | 2 | [Deep-Learning-Lab](https://github.com/Prem-Dharshan/Deep-Learning-Lab) |
 | [20XW97](courses/20XW97.md) | Computer Vision Lab | 2 | [Computer-Vision-Lab](https://github.com/Prem-Dharshan/Computer-Vision-Lab) |
 | [20XW98](courses/20XW98.md) | Functional Programming Lab | 2 | [Functional-Programming-Lab](https://github.com/Prem-Dharshan/Functional-Programming-Lab) |
 
@@ -172,6 +169,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XWO5](courses/20XWO5.md) | Computational Foundations for Robotics | 4 | – |
 | [20XWO6](courses/20XWO6.md) | Mathematical Modelling | 4 | – |
 | [20XWO7](courses/20XWO7.md) | Computational Finance | 4 | – |
+| [20XWO8](courses/20XWO8.md) | Data Visualization | – | [Data-Visualization](https://github.com/Prem-Dharshan/Data-Visualization) |
 
 ### Semester X
 
@@ -183,6 +181,10 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 
 | Repository | Courses | Authorship |
 |---|---|---|
+| [Data-Visualization](https://github.com/Prem-Dharshan/Data-Visualization) | [20XWO8](courses/20XWO8.md) | Mine, AI-assisted field guide |
+| [Data-Mining-Lab](https://github.com/Prem-Dharshan/Data-Mining-Lab) | [20XW87](courses/20XW87.md) | Mine |
+| [Information-Retrieval-Lab](https://github.com/Prem-Dharshan/Information-Retrieval-Lab) | [20XW86](courses/20XW86.md) | Mine, with credited contributions |
+| [Natural-Language-Processing-Lab](https://github.com/Prem-Dharshan/Natural-Language-Processing-Lab) | [20XWAG](courses/20XWAG.md) | Mine |
 | [Deep-Learning-Lab](https://github.com/Prem-Dharshan/Deep-Learning-Lab) | [20XW96](courses/20XW96.md) | AI-assisted |
 | [Computer-Vision-Lab](https://github.com/Prem-Dharshan/Computer-Vision-Lab) | [20XW97](courses/20XW97.md) | AI-assisted |
 | [Functional-Programming-Lab](https://github.com/Prem-Dharshan/Functional-Programming-Lab) | [20XW98](courses/20XW98.md) | AI-assisted |
