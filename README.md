@@ -53,7 +53,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 |---|---|---|---|
 | [20XW31](courses/20XW31.md) | Probability and Statistics | 4 | – |
 | [20XW32](courses/20XW32.md) | Database Management System | 3 | [PL-SQL_Triggers](https://github.com/Prem-Dharshan/PL-SQL_Triggers) |
-| [20XW33](courses/20XW33.md) | Transform Techniques | 4 | [FFT](https://github.com/Prem-Dharshan/FFT) |
+| [20XW33](courses/20XW33.md) | Transform Techniques | 4 | [Transform-Techniques](https://github.com/Prem-Dharshan/Transform-Techniques) |
 | [20XW34](courses/20XW34.md) | Design and Analysis of Algorithms | 3 | – |
 | [20XW35](courses/20XW35.md) | Microprocessor and Embedded Systems | 3 | – |
 | [20XW36](courses/20XW36.md) | Design and Analysis of Algorithms Lab | 2 | [Design-and-Analysis-of-Algorithms-Lab](https://github.com/Prem-Dharshan/Design-and-Analysis-of-Algorithms-Lab) |
@@ -208,7 +208,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [Design-and-Analysis-of-Algorithms-Lab](https://github.com/Prem-Dharshan/Design-and-Analysis-of-Algorithms-Lab) | [20XW36](courses/20XW36.md) | Mine |
 | [Data-Structures-Lab](https://github.com/Prem-Dharshan/Data-Structures-Lab) | [20XW26](courses/20XW26.md) | Mine, with credited contributions |
 | [Object-Computing-Lab](https://github.com/Prem-Dharshan/Object-Computing-Lab) | [20XW27](courses/20XW27.md) | Mine |
-| [FFT](https://github.com/Prem-Dharshan/FFT) | [20XW33](courses/20XW33.md) | Mine |
+| [Transform-Techniques](https://github.com/Prem-Dharshan/Transform-Techniques) | [20XW33](courses/20XW33.md) | Mine |
 | [Computer_Organization](https://github.com/Prem-Dharshan/Computer_Organization) | [20XW25](courses/20XW25.md) | Mine |
 | [Problem-Solving-and-C-Programming](https://github.com/Prem-Dharshan/Problem-Solving-and-C-Programming) | [20XW17](courses/20XW17.md), [20XW15](courses/20XW15.md) | Mine |
 | [Python-Programming-Lab](https://github.com/Prem-Dharshan/Python-Programming-Lab) | [20XW28](courses/20XW28.md) | Mine |
