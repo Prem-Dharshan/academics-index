@@ -114,8 +114,8 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW83](courses/20XW83.md) | Software Project Management | 3 | – |
 | [20XW84](courses/20XW84.md) | Professional Elective III | – | – |
 | [20XW85](courses/20XW85.md) | Open Elective I | – | – |
-| [20XW86](courses/20XW86.md) | Information Retrieval and Web Search Lab | 2 | [Information-Retrieval-Lab](https://github.com/Prem-Dharshan/Information-Retrieval-Lab), [sac](https://github.com/Prem-Dharshan/sac) |
-| [20XW87](courses/20XW87.md) | Data Mining Lab | 2 | [Data-Mining-Lab](https://github.com/Prem-Dharshan/Data-Mining-Lab), [sac](https://github.com/Prem-Dharshan/sac) |
+| [20XW86](courses/20XW86.md) | Information Retrieval and Web Search Lab | 2 | [Information-Retrieval-Lab](https://github.com/Prem-Dharshan/Information-Retrieval-Lab) |
+| [20XW87](courses/20XW87.md) | Data Mining Lab | 2 | [Data-Mining-Lab](https://github.com/Prem-Dharshan/Data-Mining-Lab) |
 | [20XW88](courses/20XW88.md) | Capstone Project Lab | 2 | – |
 
 ### Semester IX
@@ -195,7 +195,6 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) | [20XW66](courses/20XW66.md), [20XW61](courses/20XW61.md) | Mine |
 | [Artificial-Intelligence](https://github.com/Prem-Dharshan/Artificial-Intelligence) | [20XW67](courses/20XW67.md), [20XW62](courses/20XW62.md) | Mine |
 | [Machine-Learning](https://github.com/Prem-Dharshan/Machine-Learning) | [20XW58](courses/20XW58.md), [20XW53](courses/20XW53.md) | Mine |
-| [sac](https://github.com/Prem-Dharshan/sac) | [20XW86](courses/20XW86.md), [20XW87](courses/20XW87.md) | Mine |
 | [UNIX-Programming](https://github.com/Prem-Dharshan/UNIX-Programming) | [20XW56](courses/20XW56.md), [20XW51](courses/20XW51.md) | Mine |
 | [Compiler-Design](https://github.com/Prem-Dharshan/Compiler-Design) | [20XW64](courses/20XW64.md) | Mine |
 | [Software-Patterns](https://github.com/Prem-Dharshan/Software-Patterns) | [20XW63](courses/20XW63.md) | Mine |
@@ -221,6 +220,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 - **[UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab)** ([20XW56](courses/20XW56.md)): points to *Build Your Own Redis with C/C++* by **James Smith** ([build-your-own.org](https://build-your-own.org/redis/)), which I worked through. His code carries no licence that allows redistribution, so it was removed from the repository; credit and thanks to him.
 - **[20XW41-Notes](https://github.com/Prem-Dharshan/20XW41-Notes)** (notes on *The Design of the UNIX Operating System*, [20XW51](courses/20XW51.md)): the notes are the work of **Suvrat Apte**, who wrote most of them, with contributions from Noronha, Akshay Tayade, masif2002, lomot, Manish, Gowtham M and Anant Dubey, as recorded in the commit history. Credit and thanks to them. Not covered by my licence and not claimed as my work
 - **TheTollApp** in [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab): transactions feature by @aparna2004 (Aparna Sathyamurthi Thambu). Thanks
+- **Used Bikes.ipynb** in [Information-Retrieval-Lab](https://github.com/Prem-Dharshan/Information-Retrieval-Lab): the "Ajay" section by **Ajay H**. Thanks
 - [ML-For-Beginners](https://github.com/Prem-Dharshan/ML-For-Beginners): my fork of Microsoft's curriculum, under its original licence
 
 <sub>Course titles, codes and topic headings are factual references to the published syllabus. The syllabus itself belongs to its publisher and is not reproduced here.</sub>
