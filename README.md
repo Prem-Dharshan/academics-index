@@ -2,7 +2,7 @@
 
 Index of my coursework repositories for the **M.Sc. Software Systems** programme (2020 regulations, ten semesters, 212 credits), organised by semester and course. Each course links to a sub-index page with its topics and the repos that cover it.
 
-**36 open-source repositories (+6 private packages) · 102 courses indexed** · Author: **Prem Dharshan D**
+**37 open-source repositories (+6 private packages) · 102 courses indexed** · Author: **Prem Dharshan D**
 
 ## About my academics
 
@@ -58,7 +58,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW35](courses/20XW35.md) | Microprocessor and Embedded Systems | 3 | – |
 | [20XW36](courses/20XW36.md) | Design and Analysis of Algorithms Lab | 2 | [Design-and-Analysis-of-Algorithms-Lab](https://github.com/Prem-Dharshan/Design-and-Analysis-of-Algorithms-Lab) |
 | [20XW37](courses/20XW37.md) | Embedded Systems Lab | 2 | [Embedded-Systems-Lab](https://github.com/Prem-Dharshan/Embedded-Systems-Lab) |
-| [20XW38](courses/20XW38.md) | RDBMS Lab | 2 | [RDBMS-Lab](https://github.com/Prem-Dharshan/RDBMS-Lab), [peep-your-peeps](https://github.com/Prem-Dharshan/peep-your-peeps) (package, private) |
+| [20XW38](courses/20XW38.md) | RDBMS Lab | 2 | [RDBMS-Lab](https://github.com/Prem-Dharshan/RDBMS-Lab), [peep-your-peeps](https://github.com/Prem-Dharshan/peep-your-peeps) (package, private), [ScaleUp_1](https://github.com/Prem-Dharshan/ScaleUp_1) (package) |
 
 ### Semester IV
 
@@ -225,6 +225,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [Optimization-of-Weyerhaeuser-log-mill-operations](https://github.com/Prem-Dharshan/Optimization-of-Weyerhaeuser-log-mill-operations) | [20XW47](courses/20XW47.md) | Mine · package |
 | [PSG_CoE](https://github.com/Prem-Dharshan/PSG_CoE) | [20XW28](courses/20XW28.md) | Mine · package · private |
 | [peep-your-peeps](https://github.com/Prem-Dharshan/peep-your-peeps) | [20XW38](courses/20XW38.md) | Mine · package · private |
+| [ScaleUp_1](https://github.com/Prem-Dharshan/ScaleUp_1) | [20XW38](courses/20XW38.md) | Package · modified from [samarth-p/College-ERP](https://github.com/samarth-p/College-ERP) (unlicensed; credited) |
 
 ## Credits and related
 
