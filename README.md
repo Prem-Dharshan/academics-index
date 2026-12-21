@@ -77,14 +77,14 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 
 | Code | Course | Credits | Repositories |
 |---|---|---|---|
-| [20XW51](courses/20XW51.md) | UNIX Architecture and Programming | 3 | [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes) |
-| [20XW52](courses/20XW52.md) | Java Programming | 3 | [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) |
-| [20XW53](courses/20XW53.md) | Machine Learning | 3 | [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) |
+| [20XW51](courses/20XW51.md) | UNIX Architecture and Programming | 3 | [UNIX-Programming](https://github.com/Prem-Dharshan/UNIX-Programming) |
+| [20XW52](courses/20XW52.md) | Java Programming | 3 | [Java-Programming](https://github.com/Prem-Dharshan/Java-Programming) |
+| [20XW53](courses/20XW53.md) | Machine Learning | 3 | [Machine-Learning](https://github.com/Prem-Dharshan/Machine-Learning) |
 | [20XW54](courses/20XW54.md) | Theory of Computing | 4 | [Theory-of-Computing](https://github.com/Prem-Dharshan/Theory-of-Computing) |
 | [20XW55](courses/20XW55.md) | Professional Elective I | – | – |
-| [20XW56](courses/20XW56.md) | UNIX Shell and System Programming Lab | 2 | [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab), [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes) |
-| [20XW57](courses/20XW57.md) | Java Programming Lab | 2 | [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) |
-| [20XW58](courses/20XW58.md) | Machine Learning Lab | 2 | [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) |
+| [20XW56](courses/20XW56.md) | UNIX Shell and System Programming Lab | 2 | [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab), [UNIX-Programming](https://github.com/Prem-Dharshan/UNIX-Programming) |
+| [20XW57](courses/20XW57.md) | Java Programming Lab | 2 | [Java-Programming](https://github.com/Prem-Dharshan/Java-Programming) |
+| [20XW58](courses/20XW58.md) | Machine Learning Lab | 2 | [Machine-Learning](https://github.com/Prem-Dharshan/Machine-Learning) |
 
 ### Semester VI
 
@@ -185,16 +185,16 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [Functional-Programming-Lab](https://github.com/Prem-Dharshan/Functional-Programming-Lab) | [20XW98](courses/20XW98.md) | AI-assisted |
 | [Engineering-Graphics-and-Geometric-Modelling](https://github.com/Prem-Dharshan/Engineering-Graphics-and-Geometric-Modelling) | [20XW16](courses/20XW16.md) | Mine |
 | [Theory-of-Computing](https://github.com/Prem-Dharshan/Theory-of-Computing) | [20XW54](courses/20XW54.md) | Mine |
-| [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab) | [20XW56](courses/20XW56.md) | Third-party code (James Smith), credited |
+| [UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab) | [20XW56](courses/20XW56.md) | Pointer only; third-party code (James Smith) removed, credited and linked |
 | [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab) | [20XW68](courses/20XW68.md) | Mine, with credited contribution |
 | [Mobile-Computing-Lab](https://github.com/Prem-Dharshan/Mobile-Computing-Lab) | [20XW66](courses/20XW66.md), [20XW61](courses/20XW61.md) | Mine |
 | [Artifical-Intelligence](https://github.com/Prem-Dharshan/Artifical-Intelligence) | [20XW67](courses/20XW67.md), [20XW62](courses/20XW62.md) | Mine |
-| [ML-Codes](https://github.com/Prem-Dharshan/ML-Codes) | [20XW58](courses/20XW58.md), [20XW53](courses/20XW53.md) | Mine |
+| [Machine-Learning](https://github.com/Prem-Dharshan/Machine-Learning) | [20XW58](courses/20XW58.md), [20XW53](courses/20XW53.md) | Mine |
 | [sac](https://github.com/Prem-Dharshan/sac) | [20XW86](courses/20XW86.md), [20XW87](courses/20XW87.md) | Mine |
-| [Unix-Codes](https://github.com/Prem-Dharshan/Unix-Codes) | [20XW56](courses/20XW56.md), [20XW51](courses/20XW51.md) | Mine |
+| [UNIX-Programming](https://github.com/Prem-Dharshan/UNIX-Programming) | [20XW56](courses/20XW56.md), [20XW51](courses/20XW51.md) | Mine |
 | [compiler-design](https://github.com/Prem-Dharshan/compiler-design) | [20XW64](courses/20XW64.md) | Mine |
 | [Software-Patterns](https://github.com/Prem-Dharshan/Software-Patterns) | [20XW63](courses/20XW63.md) | Mine |
-| [Java-Codes](https://github.com/Prem-Dharshan/Java-Codes) | [20XW57](courses/20XW57.md), [20XW52](courses/20XW52.md) | Mine |
+| [Java-Programming](https://github.com/Prem-Dharshan/Java-Programming) | [20XW57](courses/20XW57.md), [20XW52](courses/20XW52.md) | Mine |
 | [Computer-Networks-Lab](https://github.com/Prem-Dharshan/Computer-Networks-Lab) | [20XW46](courses/20XW46.md), [20XW42](courses/20XW42.md) | Mine |
 | [Operating-Systems-Lab](https://github.com/Prem-Dharshan/Operating-Systems-Lab) | [20XW45](courses/20XW45.md) | Mine |
 | [Big-Data-and-Modern-Databases](https://github.com/Prem-Dharshan/Big-Data-and-Modern-Databases) | [20XWA2](courses/20XWA2.md) | Mine |
@@ -213,7 +213,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 
 ## Credits and related
 
-- **[UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab)** ([20XW56](courses/20XW56.md)): the code is from *Build Your Own Redis with C/C++* by **James Smith** ([build-your-own.org](https://build-your-own.org/redis/)), not my work and not covered by my licence.
+- **[UNIX-Shell-and-System-Programming-Lab](https://github.com/Prem-Dharshan/UNIX-Shell-and-System-Programming-Lab)** ([20XW56](courses/20XW56.md)): points to *Build Your Own Redis with C/C++* by **James Smith** ([build-your-own.org](https://build-your-own.org/redis/)), which I worked through. His code carries no licence that allows redistribution, so it was removed from the repository; credit and thanks to him.
 - **[20XW41-Notes](https://github.com/Prem-Dharshan/20XW41-Notes)** (notes on *The Design of the UNIX Operating System*, [20XW51](courses/20XW51.md)): the notes are the work of **Suvrat Apte**, who wrote most of them, with contributions from Noronha, Akshay Tayade, masif2002, lomot, Manish, Gowtham M and Anant Dubey, as recorded in the commit history. Credit and thanks to them. Not covered by my licence and not claimed as my work
 - **TheTollApp** in [Distributed-Enterprise-Computing-Lab](https://github.com/Prem-Dharshan/Distributed-Enterprise-Computing-Lab): transactions feature by @aparna2004 (Aparna Sathyamurthi Thambu). Thanks
 - [ML-For-Beginners](https://github.com/Prem-Dharshan/ML-For-Beginners): my fork of Microsoft's curriculum, under its original licence
