@@ -1,0 +1,16 @@
+title: Academics index
+description: Open-source coursework by Prem Dharshan D, organised by semester and course - C, C++, Java, Python, Haskell, UNIX, operating systems, networks, databases, data mining, information retrieval, NLP, machine learning, deep learning and computer vision.
+url: https://prem-dharshan.github.io
+baseurl: /academics-index
+author: Prem Dharshan D
+lang: en
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - LICENSE
