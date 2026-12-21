@@ -128,7 +128,7 @@ Index of my coursework repositories for the **M.Sc. Software Systems** programme
 | [20XW94](courses/20XW94.md) | Professional Elective IV | – | – |
 | [20XW95](courses/20XW95.md) | Open Elective II | – | – |
 | [20XW96](courses/20XW96.md) | Deep Learning Lab | 2 | [Data-Mining-Lab](https://github.com/Prem-Dharshan/Data-Mining-Lab) | [20XW87](courses/20XW87.md) | Mine |
-| [Information-Retrieval-Lab](https://github.com/Prem-Dharshan/Information-Retrieval-Lab) | [20XW86](courses/20XW86.md) | Mine |
+| [Information-Retrieval-Lab](https://github.com/Prem-Dharshan/Information-Retrieval-Lab) | [20XW86](courses/20XW86.md) | Mine, with credited contributions |
 | [Natural-Language-Processing-Lab](https://github.com/Prem-Dharshan/Natural-Language-Processing-Lab) | [20XWAG](courses/20XWAG.md) | Mine |
 | [Deep-Learning-Lab](https://github.com/Prem-Dharshan/Deep-Learning-Lab) |
 | [20XW97](courses/20XW97.md) | Computer Vision Lab | 2 | [Computer-Vision-Lab](https://github.com/Prem-Dharshan/Computer-Vision-Lab) |
